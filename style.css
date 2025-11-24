@@ -1,0 +1,300 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+}
+
+html {
+  font-size: clamp(14px, 1rem, 18px);
+  padding: 2rem 4rem;
+}
+
+body {
+  background-color: gray;
+}
+
+.inner {
+  background-color: white;
+  padding: 0 2rem;
+  width: 100%;
+  height: 100%;
+  border-radius: 20px;
+  position: relative;
+  background-image: url("./media/Gemini_Generated_Image_xoluqtxoluqtxolu.png");
+  background-position: top;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.inner main {
+  display: flex;
+  justify-content: space-between;
+}
+.inner .center {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  height: 90%;
+  position: absolute;
+  z-index: 2;
+}
+.inner .center .curve {
+  background-color: rgba(128, 128, 128, 0.2);
+  height: 100%;
+  width: 40%;
+  border-radius: 0 0 50% 50%;
+}
+.inner .Navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  padding-bottom: 3rem;
+}
+.inner .Navbar h1 span {
+  color: #E05710;
+  font-size: 3rem;
+}
+.inner .Navbar .Menus {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  width: 100%;
+}
+.inner .Navbar .Menus nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 2rem;
+  cursor: pointer;
+}
+.inner .Navbar .Menus nav i {
+  font-size: 1.5rem;
+}
+.inner .Navbar .Menus nav button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+  border-radius: 50px;
+  padding: 0.5rem;
+  background-color: white;
+}
+.inner .Navbar .Menus nav button i {
+  background-color: black;
+  color: white;
+  border-radius: 50%;
+  padding: 0.2rem;
+}
+.inner .topleft {
+  display: flex;
+  position: relative;
+}
+.inner .topleft .left {
+  display: flex;
+  position: absolute;
+  rotate: 90deg;
+  top: 6rem;
+  left: -6rem;
+  font-weight: 900;
+  gap: 0.5rem;
+}
+.inner .topleft .right {
+  font-weight: 900;
+  font-size: 3.5rem;
+  display: flex;
+  flex-direction: column;
+}
+.inner .bottom {
+  display: flex;
+  gap: 0.5rem;
+}
+.inner .bottom .star {
+  clip-path: polygon(50% 0%, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%);
+  width: 20px;
+  height: 20px;
+  background-color: #FEA632;
+  border: 2px solid black;
+}
+.inner .star:nth-child(5) {
+  background-color: gray;
+}
+.inner .discount {
+  margin-top: 4.5rem;
+  display: inline-block;
+  border: 2px solid black;
+  border-radius: 40%;
+  padding: 1.5rem;
+}
+.inner .discount .circle {
+  background-color: black;
+  color: white;
+  border-radius: 47%;
+  padding: 1rem;
+  transform: translateX(60%);
+  text-align: center;
+}
+.inner .discount .bottom {
+  display: flex;
+  flex-direction: column;
+}
+.inner .discount .bottom .one {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.inner .discount .bottom .one > h3 {
+  font-size: 2rem;
+  font-weight: 900;
+}
+.inner .discount .bottom .one .two h3:nth-child(2) {
+  font-size: 1rem;
+  font-weight: 500;
+}
+.inner .right {
+  width: 32%;
+}
+.inner .right .topSide {
+  display: flex;
+  justify-content: space-between;
+}
+.inner .right .topSide .colors {
+  display: flex;
+  position: relative;
+}
+.inner .right .topSide .colors h3 {
+  position: absolute;
+  rotate: 90deg;
+  top: 3%;
+  left: -100%;
+}
+.inner .right .topSide .colors .color {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.inner .right .topSide .colors .color .circles {
+  height: 2rem;
+  width: 2rem;
+  border-radius: 50%;
+}
+.inner .right .topSide .colors .color .circles:nth-child(1) {
+  background-color: lightblue;
+}
+.inner .right .topSide .colors .color .circles:nth-child(2) {
+  background-color: yellow;
+}
+.inner .right .topSide .colors .color .circles:nth-child(3) {
+  background-color: rgb(255, 81, 0);
+}
+.inner .right .topSide .colors .color .circles:nth-child(4) {
+  background-color: black;
+}
+.inner .right .topSide .Size {
+  display: flex;
+  position: relative;
+}
+.inner .right .topSide .Size .Text {
+  display: flex;
+  position: absolute;
+  top: 20%;
+  left: -180%;
+  rotate: 90deg;
+  gap: 0.5rem;
+}
+.inner .right .topSide .Size h3:nth-child(3) {
+  color: gray;
+}
+.inner .right .topSide .Size h3:nth-child(4) {
+  color: gray;
+}
+.inner .right .topSide .Size .size {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  text-align: center;
+}
+.inner .right .topSide .Size .size .size1 {
+  padding: 1rem;
+  background-color: rgba(128, 128, 128, 0.419);
+  font-size: 1.2rem;
+  font-weight: 800;
+  border-radius: 20px;
+}
+.inner .right .topSide .Size .size .size1:nth-child(2) {
+  color: white;
+  background-color: black;
+}
+.inner .right .topSide .Size .size .size1:nth-child(3) {
+  background-color: white;
+  border: 2px solid gray;
+}
+.inner .right .topSide .Size .size .size1:nth-child(5) {
+  background-color: white;
+  border: 2px solid gray;
+}
+.inner .right .bottomSide {
+  display: flex;
+  align-items: flex-end;
+  flex-direction: column;
+  margin-top: 2rem;
+}
+.inner .right .bottomSide h3:nth-child(1) {
+  font-size: 1.5rem;
+  font-weight: 900;
+  color: #E19B52;
+}
+.inner .right .bottomSide h3:nth-child(2) {
+  font-size: 3rem;
+  font-weight: 900;
+}
+.inner .right .bottomSide .bottom {
+  margin-top: 1rem;
+  font-size: 1.5rem;
+}
+.inner .right .bottomSide .bottom > i {
+  padding: 1rem;
+  border-radius: 50%;
+  background-color: #F1F1F1;
+}
+.inner .right .bottomSide .bottom button {
+  padding: 0.5rem;
+  border-radius: 50px;
+  background-color: black;
+  color: white;
+}
+.inner .right .bottomSide .bottom button i {
+  padding: 0.5rem;
+  background-color: crimson;
+  color: white;
+  border-radius: 50%;
+}
+.inner .images .img0 {
+  height: 7rem;
+  width: 7rem;
+  position: absolute;
+  background-position: center;
+  background-size: cover;
+  border-radius: 20px;
+}
+.inner .images .img0:nth-child(1) {
+  transform: translateY(-20%);
+  background-image: url("./media/image1.avif");
+  left: 10%;
+  rotate: -10deg;
+}
+.inner .images .img0:nth-child(2) {
+  transform: translateY(-20%);
+  background-image: url("./media/image2.avif");
+  left: 20%;
+}
+.inner .images .img0:nth-child(3) {
+  transform: translateY(-20%);
+  left: 75%;
+  rotate: 20deg;
+  background-image: url("./media/image3.avif");
+}/*# sourceMappingURL=style.css.map */
